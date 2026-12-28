@@ -37,3 +37,41 @@ button {
 pre {
   font-family: var(--font-geist-mono), monospace;
 }
+
+body:has(.paste),body:has(.reader){background:#f8f7f3;color:#20211f;font-family:var(--font-geist-sans,Arial),sans-serif;margin:0}
+.paste,.reader{width:min(1110px,92%);margin:auto;padding-bottom:48px}
+.paste *{box-sizing:border-box}
+.paste header,.paste header b,.paste label,.tools,.paste .publish,.reader header{display:flex;align-items:center;justify-content:space-between}
+.paste header,.reader header{height:82px;border-bottom:1px solid #d9d8d3}
+.paste header b{gap:10px;font-size:23px;letter-spacing:-1.2px}
+.paste i{font:bold 20px monospace;color:white;background:#ec511e;border-radius:10px;padding:6px 7px;letter-spacing:-3px;width:37px;text-align:center}
+.paste a,.reader a{text-decoration:none;color:inherit;font-size:14px;font-weight:600}
+.paste h1{margin:46px 0 8px;line-height:1.06;font-size:clamp(40px,5vw,68px);font-weight:650;letter-spacing:-.065em}
+.paste h1 span,.reader header p{color:#e84a13}
+.paste p{color:#656662;line-height:1.55;margin:0}
+.paste form{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(295px,1fr);gap:22px;margin-top:28px}
+.paste .stage{display:flex;border-radius:20px;padding:clamp(14px,3vw,42px);background:repeating-radial-gradient(ellipse at 98% 118%,transparent 0 11px,#fff5 12px,transparent 13px),linear-gradient(135deg,#ffc999,#ff743f 50%,#dd3b12)}
+.editor,.reader pre{background:#1b1c20;color:#f3f3f2;box-shadow:0 17px 32px #4e190942;border:1px solid #ffffff24;border-radius:13px;overflow:hidden}
+.editor{display:flex;flex-direction:column;flex:1;min-width:0}
+.paste .tools{padding:12px 18px;color:#b1b2b9;font:12px var(--font-geist-mono,monospace);border-block:1px solid #ffffff12}
+.paste em{color:#ff9968;font-size:11px;font-style:normal}
+.paste button{cursor:pointer;font:inherit;background:none;border:none;padding:4px;color:inherit}
+.paste button:disabled{cursor:default;opacity:.65}
+.paste textarea{display:block;background:transparent;border:0;width:100%;flex:1;min-height:255px;color:#fff;padding:20px;resize:vertical;font:15px/1.7 var(--font-geist-mono,monospace)}
+.paste textarea::placeholder{color:#96989f}
+.paste :focus-visible{outline:2px solid #fa6a33;outline-offset:-2px}
+.paste aside{background:white;padding:25px;border-radius:20px;border:1px solid #deddd8}
+.paste h2{font-size:21px;letter-spacing:-.045em;font-weight:650;margin:0 0 20px}
+.paste label{font-size:14px;font-weight:600;margin:20px 0 8px}
+.paste small{font-weight:400;color:#64635f}
+.paste input{width:100%;font-size:14px;padding:12px;border:1px solid #d8d8d4;border-radius:8px;background:#fbfbfa}
+.shortcuts{display:flex;gap:6px;margin-top:9px}
+.paste .shortcuts button{border:1px solid #dededa;border-radius:7px;flex:1;font-size:12px;padding:6px 0}
+.paste .shortcuts button:is(:hover,[aria-pressed=true]){background:#ffede3;color:#973109;border-color:#feaf8f}
+.paste .tools button:hover,.paste .tools button[aria-pressed=true]{color:#ffab84}
+.paste aside p{font-size:13px;margin-top:19px}
+.paste button.publish{background:#20211f;color:#fff;width:100%;border-radius:10px;padding:13px 16px;font-weight:600;margin-top:17px}
+.paste .publish:enabled:hover,.reader a{background:#bc3a0b;color:white}
+.reader a{padding:10px 14px;border-radius:9px}.reader section{margin-top:26px}.reader pre{padding:24px;white-space:pre-wrap;overflow-wrap:anywhere;box-shadow:none}
+.paste [role=alert]{color:#a02d15}
+@media(max-width:780px){.paste form{grid-template-columns:100%;gap:14px}.paste header{height:65px}.paste h1{margin-top:26px}.paste textarea{min-height:190px}.paste aside{padding:19px}}

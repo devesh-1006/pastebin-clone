@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Pastebin Clone",
+  title: "Pastebin · Share a snippet",
   description: "Secure paste-sharing with TTL and max-view limits.",
 };
 

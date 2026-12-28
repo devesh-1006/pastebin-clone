@@ -20,7 +20,7 @@ export default async function PastePage({ params }: { params: Promise<{ id: stri
   }
 
   return (
-    <main className="mx-auto flex min-h-screen max-w-5xl flex-col px-4 py-8 sm:px-6 lg:px-8">
+    <main className="reader mx-auto flex min-h-screen max-w-5xl flex-col px-4 py-8 sm:px-6 lg:px-8">
       <header className="mb-6 flex items-center justify-between gap-4 border-b border-slate-200 pb-4">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.2em] text-sky-600">Paste</p>
