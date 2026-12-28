@@ -38,14 +38,17 @@ A small production-style paste service built with Next.js, TypeScript, Tailwind 
 1. Install dependencies:
 
    ```powershell
-   cd C:\Users\dpill\Desktop\take-home
-   npm install
+   git clone https://github.com/devesh-1006/pastebin-clone.git
+   cd pastebin-clone
+   npm ci
    ```
 
-2. Copy `.env.example` to a real `.env.local` file and replace placeholders with your own values:
+2. For persistent local testing, create a private `.env.local` file in the project root with the following values (replace the placeholder with your own Neon connection string). Keep this file out of Git. For a zero-setup in-memory demo, skip the file.
 
-   ```powershell
-   Copy-Item .env.example .env.local
+   ```dotenv
+   DATABASE_URL=your-neon-postgresql-connection-string
+   APP_URL=http://localhost:3000
+   TEST_MODE=0
    ```
 
 3. Start the app:
